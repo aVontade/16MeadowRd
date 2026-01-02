@@ -1,0 +1,7 @@
+{
+  "name": "16 Meadow Road - Virtual Tour",
+  "description": "A high-end 3D architectural visualization and marketing platform for 16 Meadow Road, Cape Town. Features a realistic walkthrough, virtual furniture staging, and an AI-powered design assistant using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
